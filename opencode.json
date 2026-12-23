@@ -6,6 +6,30 @@
     "oh-my-opencode-slim"
   ],
   "lsp": true,
+  "agents": {
+    "orchestrator": {
+      "permissions": [
+        { "action": "skill", "resource": "tdd", "effect": "allow" },
+        { "action": "skill", "resource": "diagnosing-bugs", "effect": "allow" },
+        { "action": "skill", "resource": "codebase-design", "effect": "allow" },
+        { "action": "skill", "resource": "pr", "effect": "allow" },
+        { "action": "skill", "resource": "handoff", "effect": "allow" }
+      ]
+    },
+    "fixer": {
+      "permissions": [
+        { "action": "skill", "resource": "tdd", "effect": "allow" },
+        { "action": "skill", "resource": "diagnosing-bugs", "effect": "allow" },
+        { "action": "skill", "resource": "pr", "effect": "allow" }
+      ]
+    },
+    "oracle": {
+      "permissions": [
+        { "action": "skill", "resource": "diagnosing-bugs", "effect": "allow" },
+        { "action": "skill", "resource": "codebase-design", "effect": "allow" }
+      ]
+    }
+  },
   "mcp": {
     "servers": {
       "codegraph": {
