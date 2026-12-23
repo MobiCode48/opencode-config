@@ -20,13 +20,28 @@
       "permissions": [
         { "action": "skill", "resource": "tdd", "effect": "allow" },
         { "action": "skill", "resource": "diagnosing-bugs", "effect": "allow" },
-        { "action": "skill", "resource": "pr", "effect": "allow" }
+        { "action": "skill", "resource": "pr", "effect": "allow" },
+        { "action": "skill", "resource": "frontend-ui-engineering", "effect": "allow" },
+        { "action": "skill", "resource": "accessibility-engineering", "effect": "allow" },
+        { "action": "skill", "resource": "security-and-hardening", "effect": "allow" },
+        { "action": "skill", "resource": "observability-and-instrumentation", "effect": "allow" },
+        { "action": "skill", "resource": "deprecation-and-migration", "effect": "allow" }
       ]
     },
     "oracle": {
       "permissions": [
         { "action": "skill", "resource": "diagnosing-bugs", "effect": "allow" },
-        { "action": "skill", "resource": "codebase-design", "effect": "allow" }
+        { "action": "skill", "resource": "codebase-design", "effect": "allow" },
+        { "action": "skill", "resource": "accessibility-engineering", "effect": "allow" },
+        { "action": "skill", "resource": "security-and-hardening", "effect": "allow" },
+        { "action": "skill", "resource": "documentation-and-adrs", "effect": "allow" },
+        { "action": "skill", "resource": "deprecation-and-migration", "effect": "allow" }
+      ]
+    },
+    "designer": {
+      "permissions": [
+        { "action": "skill", "resource": "frontend-ui-engineering", "effect": "allow" },
+        { "action": "skill", "resource": "accessibility-engineering", "effect": "allow" }
       ]
     }
   },
